@@ -266,10 +266,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_appauth
-      sha256: "0508c98ac15392bf572060d042ea0f52f3a92c42ebdd909867110e667c810e24"
+      sha256: "089dbd96c84fa770390e0529fcd99f255a5ab0393044cbbd3642bb95ee7e0164"
       url: "https://pub.dev"
     source: hosted
-    version: "13.1.0"
+    version: "13.2.0"
   flutter_appauth_platform_interface:
     dependency: transitive
     description:
