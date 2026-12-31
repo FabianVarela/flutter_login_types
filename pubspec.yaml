@@ -34,7 +34,7 @@ dependencies:
   intl: ^0.20.2
   local_auth: ^3.0.2
   material_ui: ^1.13.0
-  pinput: ^7.0.0
+  pinput: ">=7.0.0 <9.0.0"
   qr_flutter: ^4.1.0
   shared_preferences: ^2.5.6
   sign_in_with_apple: ^8.2.0

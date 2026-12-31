@@ -841,10 +841,10 @@ packages:
     dependency: "direct main"
     description:
       name: pinput
-      sha256: d446a2a0a4b9f4d2f9c4a7e0aa1e5995d4ee09dad1d27c161953ef70b7a54fa4
+      sha256: "640778858ca6cbbdb63d28b843c10edf3e95b5e0c5c78cc2069609e65f8d8ede"
       url: "https://pub.dev"
     source: hosted
-    version: "7.0.0"
+    version: "8.0.0"
   platform:
     dependency: transitive
     description:
